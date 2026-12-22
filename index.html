@@ -3,465 +3,414 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fruitty's Travel & Adventures | Let's Travel Together, See You In Jamaica</title>
-<meta name="description" content="Let's travel together, see you in Jamaica. Jamaica-based travel agent planning custom tours, excursions and getaways in Ocho Rios, Negril and beyond, with a local guide and travel buddy for solo travelers.">
+<title>Fruitty's Travel & Adventures | Jamaica Travel Agent</title>
+<meta name="description" content="Jamaica-based travel agent offering getaways, group trips, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --canopy: #123524;
-    --canopy-deep: #0C2619;
-    --sand: #F4ECD8;
-    --sand-dim: #E9DEC4;
-    --mango: #E8A33D;
-    --mango-deep: #B87A22;
-    --hibiscus: #E1583C;
-    --ink: #1C2E1E;
-    --cream: #FBF3E1;
-    --line: rgba(251,243,225,0.18);
+    --olive:#0B8A3A; --olive-dark:#055E27; --gold:#FFC20E; --gold-light:#FFD84D;
+    --royal:#1546C8; --sand:#FFFFFF; --ink:#0E1A12; --white:#fff; --max:1140px;
   }
-  *{ box-sizing: border-box; }
-  html{ scroll-behavior: smooth; }
-  body{
-    margin:0;
-    background: var(--canopy);
-    color: var(--cream);
-    font-family: 'Work Sans', sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-  }
-  h1,h2,h3{ font-family: 'Fraunces', serif; font-weight: 500; margin:0; }
-  a{ color: inherit; }
-  img{ max-width:100%; display:block; }
-  .wrap{ max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-  .eyebrow{
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--mango);
-  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; font-family:'Work Sans',sans-serif; font-size:15px; color:var(--ink); background:var(--sand); line-height:1.6;}
+  h1,h2,h3{font-family:'Outfit',sans-serif; font-weight:700; margin:0; line-height:1.05; letter-spacing:-.02em;}
+  h1,h2{font-weight:800;}
+  a{color:inherit;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  section{padding:68px 0;}
+  .tint{background:#F0F8F2;}
+  .kicker{font-size:.95rem; color:var(--olive); font-weight:700; margin-bottom:10px;}
+  .how .kicker,.services .kicker,.portal .kicker,.hero .eyebrow{color:var(--gold);}
+  h2.section-title{font-size:clamp(2.4rem,5.2vw,4.2rem); color:var(--olive); max-width:16ch;}
+  .flag{width:30px; height:20px; border-radius:2px; vertical-align:middle; box-shadow:0 0 0 1px rgba(255,255,255,.35); flex-shrink:0;}
+  .brand{display:inline-flex; align-items:center; gap:10px;}
+  .eyebrow{display:flex; align-items:center; gap:10px;}
+  .tag .flag{margin-left:10px; width:28px; height:19px;}
+  .btn{display:inline-block; padding:14px 28px; text-decoration:none; font-weight:700; border-radius:999px; border:1.5px solid transparent; font-size:.98rem; cursor:pointer; font-family:inherit;}
+  .btn-gold{background:var(--gold); color:var(--ink);}
+  .btn-ghost{border-color:rgba(255,255,255,.7); color:#fff;}
+  .btn-olive{background:var(--olive); color:#fff;}
+  .btn:hover{opacity:.88;}
 
   /* NAV */
-  nav{
-    position: sticky; top:0; z-index: 50;
-    background: var(--canopy);
-    border-bottom: 1px solid var(--line);
-  }
-  nav .wrap{ display:flex; align-items:center; justify-content:space-between; padding-top:16px; padding-bottom:16px; }
-  .brand{ font-family:'Fraunces', serif; font-weight:600; font-size:20px; letter-spacing: 0.01em; }
-  .brand span{ color: var(--mango); }
-  .navlinks{ display:flex; gap:28px; font-size:14px; }
-  .navlinks a{ text-decoration:none; opacity:0.85; }
-  .navlinks a:hover{ opacity:1; }
-  .btn{
-    font-family:'IBM Plex Mono', monospace;
-    font-size: 13px;
-    letter-spacing: 0.04em;
-    text-decoration:none;
-    display:inline-block;
-    padding: 12px 22px;
-    border-radius: 100px;
-    border: 1px solid var(--mango);
-    color: var(--mango);
-    transition: background 0.15s ease, color 0.15s ease;
-  }
-  .btn:hover{ background: var(--mango); color: var(--canopy-deep); }
-  .btn.solid{ background: var(--mango); color: var(--canopy-deep); }
-  .btn.solid:hover{ background: var(--cream); border-color: var(--cream); }
-  .navcta{ display:none; }
-  @media(min-width:720px){ .navcta{ display:inline-block; } }
+  header{position:absolute; top:0; left:0; right:0; z-index:10;}
+  .navbar{max-width:var(--max); margin:0 auto; padding:22px 28px; display:flex; justify-content:space-between; align-items:center;}
+  .brand{font-family:'Outfit',sans-serif; font-weight:700; font-size:1.25rem; color:#fff; text-decoration:none;}
+  nav a{color:#fff; text-decoration:none; margin-left:26px; font-size:.95rem;}
+  nav a.pill{background:var(--gold); color:var(--ink); padding:9px 20px; border-radius:999px;}
+  .menu-toggle{display:none; background:none; border:none; color:#fff; font-size:1.7rem; cursor:pointer;}
 
-  /* HERO */
-  .hero{ padding: 88px 0 96px; position:relative; overflow:hidden; }
-  .hero-flight{
-    position:absolute; top:60px; right:-40px; width:260px; opacity:0.14;
-    stroke: var(--cream); fill:none; stroke-width:1.4;
+  /* HERO: drop a photo at images/hero.jpg and it appears automatically */
+  .hero{
+    min-height:92vh; display:flex; align-items:flex-end; color:#fff; padding:150px 0 80px;
+    background:
+      linear-gradient(180deg, rgba(5,94,39,.15) 0%, rgba(5,94,39,.78) 100%),
+      url('images/hero.jpg') center/cover no-repeat,
+      linear-gradient(135deg, #0B8A3A 0%, #1546C8 100%);
   }
-  .hero h1{
-    font-size: clamp(38px, 6vw, 66px);
-    line-height: 1.04;
-    max-width: 780px;
-  }
-  .hero h1 em{ font-style: italic; color: var(--mango); }
-  .hero p.lede{
-    max-width: 520px;
-    margin-top: 22px;
-    font-size: 18px;
-    color: var(--sand-dim);
-  }
-  .hero-actions{ margin-top: 34px; display:flex; gap:14px; flex-wrap:wrap; }
-  .hero-strip{
-    margin-top: 64px;
-    display:flex; gap: 40px; flex-wrap:wrap;
-    border-top: 1px solid var(--line);
-    padding-top: 24px;
-  }
-  .stat{ font-family:'IBM Plex Mono', monospace; }
-  .stat b{ display:block; font-size:22px; color: var(--mango); font-weight:500; }
-  .stat span{ font-size:12px; color: var(--sand-dim); text-transform:uppercase; letter-spacing:0.08em; }
+  .hero .eyebrow{font-size:.95rem; color:var(--gold-light); margin-bottom:18px;}
+  .hero h1{font-size:clamp(3.6rem,11vw,8rem); max-width:9ch; font-weight:900; line-height:.95;}
+  .hero p{font-size:1.05rem; max-width:44ch; margin:22px 0 32px; color:#f0eee3;}
+  .hero .actions{display:flex; gap:14px; flex-wrap:wrap;}
 
-  /* PACKAGES — passport stamp cards */
-  section{ padding: 84px 0; }
-  .section-head{ max-width: 620px; margin-bottom: 48px; }
-  .section-head h2{ font-size: clamp(28px,4vw,40px); margin-top:10px; }
-  .section-head p{ color: var(--sand-dim); margin-top:14px; font-size: 16px; }
+  /* WHAT WE DO STRIP */
+  .strip{background:var(--olive); color:#fff; padding:28px 0;}
+  .strip .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .strip strong{display:block; font-family:'Outfit',sans-serif; font-size:1.45rem; color:var(--gold); font-weight:800;}
+  .strip span{font-size:.9rem; color:#fff;}
 
-  .packages{ display:grid; grid-template-columns: repeat(auto-fit, minmax(280px,1fr)); gap: 28px; }
-  .stamp-card{
-    background: var(--sand);
-    color: var(--ink);
-    border-radius: 18px;
-    padding: 30px 28px 28px;
-    position: relative;
-  }
-  .stamp{
-    width: 92px; height: 92px;
-    border-radius: 50%;
-    border: 2px dashed var(--hibiscus);
-    display:flex; align-items:center; justify-content:center;
-    text-align:center;
-    transform: rotate(-8deg);
-    margin-bottom: 20px;
-  }
-  .stamp b{
-    font-family:'IBM Plex Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--hibiscus);
-    line-height:1.3;
-  }
-  .stamp-card h3{ font-size: 23px; color: var(--ink); }
-  .stamp-card .loc{
-    font-family:'IBM Plex Mono', monospace;
-    font-size: 12px;
-    color: var(--mango-deep);
-    text-transform:uppercase;
-    letter-spacing:0.06em;
-    margin-top:4px;
-  }
-  .stamp-card p{ margin-top: 14px; font-size: 15px; color: #3A4A3B; }
-  .stamp-card ul{ margin: 18px 0 0; padding:0; list-style:none; font-size:14px; }
-  .stamp-card li{ padding-left: 18px; position:relative; margin-bottom:8px; color:#3A4A3B; }
-  .stamp-card li:before{ content:"—"; position:absolute; left:0; color: var(--hibiscus); }
+  /* PACKAGES */
+  .trip-list{margin-top:44px; border-top:1px solid rgba(11,138,58,.25);}
+  .trip{display:grid; grid-template-columns:1.4fr 1fr auto; gap:24px; align-items:center; padding:26px 0; border-bottom:1px solid rgba(11,138,58,.25);}
+  .trip h3{font-size:2rem; color:var(--olive); font-weight:800;}
+  .trip p{margin:6px 0 0; color:#38453c; max-width:52ch;}
+  .trip .meta{font-size:.92rem; color:var(--royal); font-weight:500;}
+  .trip a.go{color:var(--olive); font-weight:600; text-decoration:none; border-bottom:2px solid var(--gold);}
+
+  /* HOW IT WORKS */
+  .how{background:var(--olive); color:var(--sand);}
+  .how h2.section-title{color:#fff;}
+  .steps{display:grid; grid-template-columns:repeat(5,1fr); gap:22px; margin-top:48px;}
+  .step{border-top:2px solid var(--gold); padding-top:18px;}
+  .step .n{font-family:'Outfit',sans-serif; font-size:2.4rem; font-weight:900; color:var(--gold);}
+  .step h3{font-size:1.25rem; margin:6px 0; color:#fff;}
+  .step p{font-size:.92rem; color:#fff; margin:0;}
+
+  /* EXCUSES */
+  .excuses-grid{display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:44px;}
+  .excuse{background:#fff; padding:26px; border-left:6px solid var(--gold); box-shadow:0 2px 0 rgba(21,70,200,.08);}
+  .excuse h3{font-size:1.45rem; color:var(--royal); margin-bottom:8px; font-weight:800;}
+  .excuse p{margin:0; color:#38453c;}
+
+  /* VISA + MENTORSHIP */
+  .services{background:var(--royal); color:#fff;}
+  .services .wrap{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
+  .services h2{font-size:clamp(2.1rem,4vw,3.2rem); color:#fff; margin-bottom:12px;}
+  .services p{color:#fff; max-width:46ch;}
+  .services .kicker{color:var(--gold);}
 
   /* ABOUT */
-  .about{ background: var(--canopy-deep); }
-  .about-grid{ display:grid; grid-template-columns: 1fr; gap: 40px; }
-  @media(min-width:820px){ .about-grid{ grid-template-columns: 1.1fr 0.9fr; align-items:center; } }
-  .about h2{ font-size: clamp(28px,4vw,38px); }
-  .about p{ color: var(--sand-dim); margin-top:16px; font-size:16px; max-width: 480px; }
-  .about-card{
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 28px;
-    background: rgba(251,243,225,0.03);
-  }
-  .about-card .eyebrow{ margin-bottom:10px; display:block; }
-  .about-card h3{ font-size:20px; color:var(--cream); margin-bottom:10px; }
-  .about-card p{ font-size:14px; color: var(--sand-dim); max-width:none; margin-top:0; }
+  .about .wrap{display:grid; grid-template-columns:.8fr 1.2fr; gap:56px; align-items:center;}
+  .photos{display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto auto; gap:12px;}
+  .photo{border-radius:4px; background-size:cover; background-position:center;}
+  .photo.main{grid-column:1 / 3; aspect-ratio:4/5; background-image:url('images/negayle.jpg'),linear-gradient(160deg,var(--gold-light),var(--olive));}
+  .photo.p2{aspect-ratio:1/1; background-image:url('images/negayle2.jpg'),linear-gradient(160deg,var(--royal),var(--olive));}
+  .photo.p3{aspect-ratio:1/1; background-image:url('images/negayle3.jpg'),linear-gradient(160deg,var(--olive),var(--gold));}
+  .about{background:#F0F8F2;}
+  .about p{max-width:54ch; color:#38453c; font-size:1rem;}
 
-  /* CONTACT */
-  .contact{
-    background: var(--sand);
-    color: var(--ink);
-    border-radius: 24px;
-    margin: 0 auto;
-    max-width: 1080px;
-    padding: 56px 40px;
-    text-align:center;
-  }
-  .contact h2{ font-size: clamp(28px,5vw,42px); color: var(--ink); }
-  .contact p{ color:#3A4A3B; max-width:480px; margin: 16px auto 30px; }
-  .contact-actions{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
-  .btn-dark{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    text-decoration:none;
-    padding: 14px 26px;
-    border-radius:100px;
-    background: var(--ink);
-    color: var(--cream);
-  }
-  .btn-dark:hover{ background: var(--hibiscus); }
-  .btn-outline-dark{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    text-decoration:none;
-    padding: 14px 26px;
-    border-radius:100px;
-    border: 1px solid var(--ink);
-    color: var(--ink);
-  }
+  /* FAQ */
+  .faq{background:#fff;}
+  details{border-bottom:1px solid #e4e0d1; padding:18px 0; max-width:760px;}
+  summary{cursor:pointer; font-family:'Outfit',sans-serif; font-size:1.25rem; color:var(--olive); font-weight:700;}
+  details p{margin:10px 0 0; color:#38453c;}
 
-  footer{ padding: 40px 0 60px; }
-  footer .wrap{ display:flex; flex-direction:column; gap:6px; align-items:center; text-align:center; }
-  footer .brand{ font-size:16px; }
-  footer p{ font-size:13px; color: var(--sand-dim); }
+  /* INQUIRY */
+  .inquiry{background:var(--olive-dark); color:#fff;}
+  .inquiry .kicker{color:var(--gold);}
+  .inquiry .wrap{display:grid; grid-template-columns:.9fr 1.1fr; gap:56px;}
+  .inquiry h2{font-size:clamp(2.6rem,5vw,4rem); color:#fff; font-weight:900;}
+  .inquiry .hint{color:#fff; max-width:36ch; margin-top:14px;}
+  .contact-lines{margin-top:26px; display:grid; gap:6px; color:var(--gold-light);}
+  .contact-lines a{text-decoration:none;}
+  form{display:grid; gap:16px;}
+  .row{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  label{display:block; font-size:.85rem; margin-bottom:6px; color:#e9e7da;}
+  input,select,textarea{width:100%; padding:13px 14px; border:none; border-radius:4px; font-family:inherit; font-size:.98rem;}
+  textarea{min-height:100px; resize:vertical;}
+  button[type=submit]{justify-self:start; background:var(--gold); color:var(--ink); border:none; padding:15px 34px; font-size:1rem; border-radius:999px; cursor:pointer; font-weight:500;}
+  #form-status{font-size:.92rem; min-height:1.3em;}
 
-  .inquiry-form{
-    margin-top: 36px;
-    text-align: left;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-  }
-  .inquiry-form .full{ grid-column: 1 / -1; }
-  .inquiry-form label{
-    font-family:'IBM Plex Mono', monospace;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--mango-deep);
-    display:block;
-    margin-bottom: 6px;
-  }
-  .inquiry-form input,
-  .inquiry-form textarea{
-    width: 100%;
-    font-family: 'Work Sans', sans-serif;
-    font-size: 15px;
-    padding: 12px 14px;
-    border-radius: 10px;
-    border: 1px solid rgba(28,46,30,0.18);
-    background: #FFFDF7;
-    color: var(--ink);
-  }
-  .inquiry-form textarea{ resize: vertical; min-height: 90px; }
-  .inquiry-form .full.submit-row{
-    display:flex; justify-content:center; margin-top: 6px;
-  }
-  .inquiry-form button{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    padding: 14px 30px;
-    border-radius: 100px;
-    background: var(--ink);
-    color: var(--cream);
-    border: none;
-    cursor: pointer;
-  }
-  .inquiry-form button:hover{ background: var(--hibiscus); }
-  @media(max-width:600px){ .inquiry-form{ grid-template-columns: 1fr; } }
 
-  .divider-or{
-    text-align:center; margin: 40px 0 -10px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size: 12px; text-transform:uppercase; letter-spacing:0.1em;
-    color: #7C8A72;
-  }
+  /* REVIEWS */
+  .reviews{background:#fff;}
+  .review-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:40px;}
+  .review{margin:0;}
+  .review .shot{aspect-ratio:3/4; border-radius:4px; background-size:cover; background-position:center;}
+  .review figcaption{font-size:.9rem; color:#38453c; margin-top:10px;}
+  .review figcaption strong{display:block; color:var(--olive); font-family:'Outfit',sans-serif; font-size:1.05rem;}
+  .r1 .shot{background-image:url('images/review1.jpg'),linear-gradient(160deg,var(--gold-light),var(--olive));}
+  .r2 .shot{background-image:url('images/review2.jpg'),linear-gradient(160deg,var(--royal),var(--olive));}
+  .r3 .shot{background-image:url('images/review3.jpg'),linear-gradient(160deg,var(--olive),var(--gold));}
+  .r4 .shot{background-image:url('images/review4.jpg'),linear-gradient(160deg,var(--olive),var(--royal));}
+  .r5 .shot{background-image:url('images/review5.jpg'),linear-gradient(160deg,var(--gold),var(--royal));}
+  .r6 .shot{background-image:url('images/review6.jpg'),linear-gradient(160deg,var(--gold-light),var(--royal));}
 
-  .fill-note{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color: var(--hibiscus);
-    background: rgba(225,88,60,0.12);
-    display:inline-block;
-    padding: 2px 8px;
-    border-radius: 4px;
+  /* PORTAL */
+  .portal{background:var(--olive-dark); color:#fff;}
+  .portal .wrap{display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center;}
+  .portal h2.section-title{color:#fff;}
+  .portal p{color:#fff; max-width:48ch; margin:18px 0 0;}
+  .portal ul{list-style:none; padding:0; margin:22px 0 28px; display:grid; gap:10px;}
+  .portal li{padding-left:22px; position:relative; color:#f0eee3;}
+  .portal li::before{content:""; position:absolute; left:0; top:.65em; width:10px; height:10px; border-radius:50%; background:var(--gold);}
+  .portal-card{background:#fff; color:var(--ink); padding:30px; border-radius:4px; border-top:6px solid var(--gold);}
+  .portal-card h3{color:var(--olive); font-size:1.4rem; margin-bottom:4px;}
+  .portal-card .m{color:#666; font-size:.9rem; margin-bottom:16px;}
+  .portal-card .line{display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid #eee; font-size:.95rem;}
+  .portal-card .pay{display:block; text-align:center; margin-top:18px; background:var(--gold); padding:12px; border-radius:999px; font-weight:500;}
+
+  footer{background:var(--ink); color:#cfcabb; padding:44px 0; font-size:.92rem;}
+  footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:18px;}
+  footer .tag{font-family:'Outfit',sans-serif; color:var(--gold); font-size:1.3rem; font-weight:800;}
+  footer a{text-decoration:none; margin-right:18px;}
+
+  @media (max-width:860px){
+    section{padding:60px 0;}
+    nav{display:none;}
+    .menu-toggle{display:block;}
+    nav.open{display:flex; flex-direction:column; position:absolute; top:70px; left:20px; right:20px; background:var(--olive-dark); padding:18px 22px; border-radius:6px;}
+    nav.open a{margin:10px 0;}
+    .strip .wrap{grid-template-columns:1fr 1fr;}
+    .trip{grid-template-columns:1fr; gap:10px;}
+    .steps{grid-template-columns:1fr 1fr;}
+    .excuses-grid,.services .wrap,.about .wrap,.inquiry .wrap{grid-template-columns:1fr;}
+    .row{grid-template-columns:1fr;}
+    .review-grid{grid-template-columns:1fr 1fr;}
+    .portal .wrap{grid-template-columns:1fr;}
+    .photos{max-width:420px;}
   }
-    /* NEW COLOURS: white main screen with royal blue */
-  :root{ --royal:#1F4FB4; --gold-text:#9A6A14; }
-  .hero, #packages{ background:#FFFFFF; color:var(--ink); }
-  #packages{ border-top:1px solid rgba(31,79,180,0.12); }
-  .hero h1{ color:var(--royal); }
-  .hero h1 em{ color:var(--gold-text); }
-  .hero p.lede{ color:#3A4A3B; }
-  .hero .eyebrow, #packages .eyebrow{ color:var(--royal); }
-  .hero-flight{ stroke:var(--royal); opacity:0.12; }
-  .hero-strip{ border-top-color:rgba(31,79,180,0.2); }
-  .hero .stat b{ color:var(--royal); }
-  .hero .stat span{ color:#3A4A3B; }
-  .hero .btn{ border-color:var(--royal); color:var(--royal); }
-  .hero .btn:hover{ background:var(--royal); color:#FFFFFF; }
-  .hero .btn.solid{ background:var(--royal); color:#FFFFFF; border-color:var(--royal); }
-  .hero .btn.solid:hover{ background:var(--canopy); border-color:var(--canopy); color:#FFFFFF; }
-  #packages .section-head h2{ color:var(--royal); }
-  #packages .section-head p{ color:#3A4A3B; }
-  .stamp-card{ border:1px solid rgba(18,53,36,0.12); }
-    .gallery{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-  .gallery figure{ margin:0; }
-  .gallery img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:14px; }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="jm-flag" viewBox="0 0 60 40">
+    <rect width="60" height="40" fill="#009B3A"/>
+    <polygon points="0,0 30,20 0,40" fill="#000"/>
+    <polygon points="60,0 30,20 60,40" fill="#000"/>
+    <path d="M0 0 L60 40 M60 0 L0 40" stroke="#FED100" stroke-width="7" fill="none"/>
+  </symbol>
+</svg>
 
-<nav>
-  <div class="wrap">
-    <div class="brand">Fruitty's <span>Travel</span> &amp; Adventures</div>
-    <div class="navlinks">
+<header>
+  <div class="navbar">
+    <a href="#top" class="brand"><svg class="flag" role="img" aria-label="Jamaican flag"><use href="#jm-flag"/></svg>Fruitty's Travel &amp; Adventures</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
+    <nav id="nav">
       <a href="#packages">Packages</a>
+      <a href="#how">How it works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#services">Visas</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <div class="navlinks">
-      <a href="#packages">Packages</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a href="portal.html">My trip</a>
-    </div>
-    <a class="btn navcta" href="#contact">Plan my trip</a>
-  </div>
-    </div>
-    <a class="btn navcta" href="#contact">Plan my trip</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <p class="eyebrow">Jamaica-based &middot; Custom itineraries</p>
-    <h1>Your next escape,<br><em>planned by someone</em><br>who's actually been there.</h1>
-    <p class="lede">Ocho Rios waterfalls, Negril sunsets, or a spontaneous 48 hours out of MBJ — Fruitty's Travel builds trips around how you actually want to feel, not a generic package.</p>
-    <div class="hero-actions">
-      <a class="btn solid" href="#contact">Start planning</a>
-      <a class="btn" href="#packages">See packages</a>
-    </div>
-    <div class="hero-strip">
-      <div class="stat"><b>100</b><span>Jamaica spots being reviewed firsthand</span></div>
-      <div class="stat"><b>MBJ</b><span>Home airport for fast getaways</span></div>
-      <div class="stat"><b>1:1</b><span>Every trip planned personally</span></div>
-    </div>
+      <a href="portal.html">Client Portal</a>
+      <a href="#plan" class="pill">Book a consult</a>
+    </nav>
   </div>
 </header>
 
+<section class="hero" id="top" style="padding-bottom:80px;">
+  <div class="wrap">
+    <div class="eyebrow"><svg class="flag" role="img" aria-label="Jamaican flag"><use href="#jm-flag"/></svg>Jamaica-based travel agent</div>
+    <h1>Let's Travel Together</h1>
+    <p>Getaways, group trips, visa help and personal trip planning, handled by someone who knows Jamaica from the ground up. See you in Jamaica.</p>
+    <div class="actions">
+      <a href="#plan" class="btn btn-gold">Plan my trip</a>
+      <a href="#packages" class="btn btn-ghost">See packages</a>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div><strong>Getaways</strong><span>Jamaica &amp; short international escapes</span></div>
+    <div><strong>Group trips</strong><span>Schools, families, friends</span></div>
+    <div><strong>Visa help</strong><span>Guidance through your application</span></div>
+    <div><strong>Solo-friendly</strong><span>Companionship for solo travelers</span></div>
+  </div>
+</div>
+
 <section id="packages">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Packages</p>
-      <h2>Built for how you travel</h2>
-      <p>A starting point for every trip — every package is adjusted to your dates, group size, and budget.</p>
-    </div>
-    <div class="packages">
-
-      <div class="stamp-card">
-        <div class="stamp"><b>Ocho<br>Rios</b></div>
-        <div class="loc">St. Ann, Jamaica</div>
-        <h3>The Ocho Rios Escape</h3>
-        <p>Waterfalls, horseback rides along the coast, and easy island pace — a classic Jamaican getaway done right.</p>
-        <ul>
-          <li>Caribbean horseback ride experience</li>
-          <li>Curated stay recommendations</li>
-          <li>Local guide connections</li>
-        </ul>
+    <div class="kicker">Packages</div>
+    <h2 class="section-title">Pick a trip, we handle the rest.</h2>
+    <div class="trip-list">
+      <div class="trip">
+        <div><h3>Ocho Rios Escape</h3><p>Horseback ride along the Caribbean shore, waterfalls and local food at a relaxed pace.</p></div>
+        <div class="meta">Ocho Rios, Jamaica</div>
+        <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
-
-      <div class="stamp-card">
-        <div class="stamp"><b>48<br>Hours</b></div>
-        <div class="loc">Via MBJ</div>
-        <h3>The 48-Hour Getaway</h3>
-        <p>A short-notice international run through Sangster International — for when you just need to leave for a couple of days.</p>
-        <ul>
-          <li>Flights timed around a full weekend</li>
-          <li>No-fuss, low-planning itinerary</li>
-          <li>Built for spontaneous trips</li>
-        </ul>
+      <div class="trip">
+        <div><h3>The 48-Hour Getaway</h3><p>A short international escape planned tightly around MBJ. Leave Friday and be home before the work week.</p></div>
+        <div class="meta">Departing Montego Bay (MBJ)</div>
+        <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
-
-      <div class="stamp-card">
-        <div class="stamp"><b>Negril<br>W.E.</b></div>
-        <div class="loc">Westmoreland, Jamaica</div>
-        <h3>The Negril Escape</h3>
-        <p>Seven Mile Beach, cliffside sunsets at Rick's Cafe, and nights out at Ivan's — the relaxed side of the island.</p>
-        <ul>
-          <li>Beachfront stay options</li>
-          <li>Sunset + nightlife route</li>
-          <li>Site-tested by Fruitty's Travel</li>
-        </ul>
+      <div class="trip">
+        <div><h3>All-inclusive resort stay</h3><p>5-day / 4-night packages at top Jamaican resorts, with excursions and airport transfers you can add on.</p></div>
+        <div class="meta">Montego Bay &amp; north coast</div>
+        <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
-
+      <div class="trip">
+        <div><h3>Group &amp; school trips</h3><p>Full logistics for larger groups, including hotels, family-friendly options and coordination from first call to last flight.</p></div>
+        <div class="meta">Worldwide</div>
+        <a class="go" href="#plan">Start a group inquiry</a>
+      </div>
     </div>
   </div>
 </section>
-<section id="gallery">
+
+<section class="how" id="how">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Happy travelers</p>
-      <h2>Trips with Fruitty's</h2>
-    </div>
-    <div class="gallery">
-      <figure><img src="trip1.jpg" alt="Fruitty's Travel trip photo 1" loading="lazy"></figure>
-      <figure><img src="trip2.jpg" alt="Fruitty's Travel trip photo 2" loading="lazy"></figure>
-      <figure><img src="trip3.jpg" alt="Fruitty's Travel trip photo 3" loading="lazy"></figure>
-      <figure><img src="trip4.jpg" alt="Fruitty's Travel trip photo 4" loading="lazy"></figure>
-      <figure><img src="trip5.jpg" alt="Fruitty's Travel trip photo 5" loading="lazy"></figure>
-      <figure><img src="trip6.jpg" alt="Fruitty's Travel trip photo 6" loading="lazy"></figure>
-      <figure><img src="trip8.jpg" alt="Fruitty's Travel trip photo 8" loading="lazy"></figure>
-      <figure><img src="trip9.jpg" alt="Fruitty's Travel trip photo 9" loading="lazy"></figure>
-      <figure><img src="trip10.jpg" alt="Fruitty's Travel trip photo 10" loading="lazy"></figure>
-      <figure><img src="trip11.jpg" alt="Fruitty's Travel trip photo 11" loading="lazy"></figure>
-      <figure><img src="trip12.jpg" alt="Fruitty's Travel trip photo 12" loading="lazy"></figure>
-      <figure><img src="trip13.jpg" alt="Fruitty's Travel trip photo 13" loading="lazy"></figure>
+    <div class="kicker">How it works</div>
+    <h2 class="section-title">From "I want to go" to wheels up.</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Tell me your idea</h3><p>Fill in the form or message me on WhatsApp with where and when.</p></div>
+      <div class="step"><div class="n">2</div><h3>Get your quote</h3><p>I send options and clear pricing built around your budget.</p></div>
+      <div class="step"><div class="n">3</div><h3>Secure your spot</h3><p>Pay your deposit through a secure Fygaro invoice link made just for you.</p></div>
+      <div class="step"><div class="n">4</div><h3>Track it all</h3><p>Your private trip page shows your itinerary and balance due.</p></div>
+      <div class="step"><div class="n">5</div><h3>Travel</h3><p>Pre-trip guidance and support so nothing catches you off guard.</p></div>
     </div>
   </div>
 </section>
-  <section id="reviews">
+
+<section class="tint">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">Reviews</p>
-      <h2>What travelers say</h2>
+    <div class="kicker">Still thinking about it?</div>
+    <h2 class="section-title">Every excuse, handled.</h2>
+    <div class="excuses-grid">
+      <div class="excuse"><h3>"I've never travelled before."</h3><p>That's fine. I walk you through documents, packing and the airport so nothing feels new or scary.</p></div>
+      <div class="excuse"><h3>"I'd be going on my own."</h3><p>Solo travelers are welcome. Companionship for solo trips is part of what I offer.</p></div>
+      <div class="excuse"><h3>"It's a lot of money at once."</h3><p>You secure your spot with a deposit and pay the balance before you travel, invoice by invoice.</p></div>
+      <div class="excuse"><h3>"What about my visa?"</h3><p>I offer visa services and guide you through the requirements for your destination.</p></div>
     </div>
-    <div class="reviews" id="review-list">
-      <p class="reviews-empty">Reviews from my first travelers are coming soon.</p>
-    </div>
-    <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfunzD-_Wk0aTW5eYAN62J5sKGt-85cXcYRyv4LJQmo6xV-3A/viewform" target="_blank" rel="noopener">Leave a review</a></p>
   </div>
 </section>
-<section class="about" id="about">
-  <div class="wrap about-grid">
+
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="kicker">Client reviews</div>
+    <h2 class="section-title">Real clients. Real trips.</h2>
+    <div class="review-grid">
+      <figure class="review r1"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+      <figure class="review r2"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+      <figure class="review r3"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+      <figure class="review r4"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+      <figure class="review r5"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+      <figure class="review r6"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="portal" id="portal">
+  <div class="wrap">
     <div>
-      <p class="eyebrow">About</p>
-      <h2>A country girl at heart, planning trips across the island she grew up on.</h2>
-      <p>Fruitty's Travel & Adventures is built on knowing Jamaica firsthand — not just booking it. Every recommendation comes from a real visit, a real conversation with the people who run the place, or a client's honest feedback.</p>
-      <p>Behind the business: years in customer service, a young daughter to build a future for, and a running project to visit 100 spots across Jamaica and give an honest read on which ones are actually worth the trip.</p>
+      <div class="kicker">Client portal</div>
+      <h2 class="section-title">Your trip, all in one place.</h2>
+      <p>Once you book, you get your own private page for your trip. No chasing messages to find out what is planned or what is left to pay.</p>
+      <ul>
+        <li>See your full itinerary</li>
+        <li>Check your total, deposit paid and balance due</li>
+        <li>Pay your balance securely through your Fygaro invoice</li>
+      </ul>
+      <a href="portal.html" class="btn btn-gold">Open client portal</a>
     </div>
-    <div class="about-card">
-      <span class="eyebrow">Currently building</span>
-      <h3>The 100 Places Project</h3>
-      <p>An ongoing series covering 100 locations across Jamaica — honest reviews on whether the popular tourist spots live up to the hype, alongside the local favorites most visitors never hear about.</p>
+    <div class="portal-card" aria-hidden="true">
+      <h3>Your Trip</h3>
+      <div class="m">Destination &middot; Dates</div>
+      <div class="line"><span>Total</span><span>$0.00</span></div>
+      <div class="line"><span>Paid so far</span><span>$0.00</span></div>
+      <div class="line"><strong>Balance due</strong><strong>$0.00</strong></div>
+      <div class="pay">Pay balance via Fygaro</div>
     </div>
   </div>
 </section>
 
-<section id="contact">
+<section class="services" id="services">
   <div class="wrap">
-    <div class="contact">
-      <p class="eyebrow" style="color:var(--hibiscus);">Get in touch</p>
-      <h2>Let's plan your trip.</h2>
-      <p>Tell me your dates, your group, and what kind of trip you're after — I'll put together options.</p>
-      <div class="contact-actions">
-        <a class="btn-dark" href="https://wa.me/18767973938" target="_blank" rel="noopener">Message on WhatsApp</a>
-        <a class="btn-outline-dark" href="mailto:fruittystravelsandadventures@gmail.com">Email me</a>
-      </div>
-
-      <p class="divider-or">or send the details directly</p>
-<a class="btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLScxW5fgsCXNctCyRKkub6Saf_VVdOCcs3fgKxvFYQ6SmJdmCQ/viewform" target="_blank" rel="noopener">Request a hotel stay</a>
+    <div>
+      <div class="kicker">Visa services</div>
+      <h2>Entry requirements, sorted.</h2>
+      <p>Not sure what you need to enter your destination? Ask for help with your visa application and requirements before you book anything.</p>
+      <p style="margin-top:20px;"><a href="#plan" class="btn btn-gold">Ask about visas</a></p>
     </div>
+    <div>
+      <div class="kicker">Mentorship</div>
+      <h2>Want to sell travel too?</h2>
+      <p>Interested in becoming a travel agent? Get in touch to hear about the mentorship program as it opens up.</p>
+      <p style="margin-top:20px;"><a href="#plan" class="btn btn-ghost">Register interest</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="photos">
+      <div class="photo main" role="img" aria-label="Founder of Fruitty's Travel & Adventures"></div>
+      <div class="photo p2" role="img" aria-label="Fruitty's Travel & Adventures founder on a trip"></div>
+      <div class="photo p3" role="img" aria-label="Fruitty's Travel & Adventures founder travelling"></div>
+    </div>
+    <div>
+      <div class="kicker">Meet your agent</div>
+      <h2 class="section-title">Rooted in Jamaica, growing with every trip.</h2>
+      <p style="margin-top:20px;">I started Fruitty's Travel &amp; Adventures because I was told I could make good money in this industry, and I believed it would let me travel a lot, something I had just started to get interested in. What began as an opportunity has grown into a real love for travel. My understanding of the industry keeps growing, and so does the care I put into every trip.</p>
+      <p>I plan each trip personally and give honest advice on what is actually worth your time and money, in Jamaica and beyond.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="kicker">Good to know</div>
+    <h2 class="section-title" style="margin-bottom:30px;">Common questions</h2>
+    <details><summary>Where are you based?</summary><p>I'm based in Jamaica and work with travelers from across the island and overseas.</p></details>
+    <details><summary>How do I pay?</summary><p>Once your trip is confirmed, I create an invoice for your exact amount and send you a secure Fygaro payment link.</p></details>
+    <details><summary>Can I book from outside Jamaica?</summary><p>Yes, send an inquiry with your dates and where you're travelling from and I'll follow up.</p></details>
+    <details><summary>What's your cancellation policy?</summary><p>Cancellation and refund terms are shared with every quote before you pay a deposit.</p></details>
+  </div>
+</section>
+
+<section class="inquiry" id="plan">
+  <div class="wrap">
+    <div>
+      <h2>Plan my trip</h2>
+      <p class="hint">Tell me where and when. I'll reply personally with options and pricing, usually within a day.</p>
+      <div class="contact-lines">
+        <a href="https://wa.me/18767973938">WhatsApp: +1 876-797-3938</a>
+        <a href="mailto:fruittystravelsandadventures@gmail.com">fruittystravelsandadventures@gmail.com</a>
+      </div>
+    </div>
+    <form id="inquiryForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <div class="row">
+        <div><label for="name">Full name</label><input type="text" id="name" name="name" required></div>
+        <div><label for="contact">Email or WhatsApp</label><input type="text" id="contact" name="contact" required></div>
+      </div>
+      <div class="row">
+        <div><label for="interest">I'm interested in</label>
+          <select id="interest" name="interest">
+            <option>A getaway / package</option><option>Group or school trip</option><option>Visa help</option><option>Travel mentorship</option><option>Book a consultation</option>
+          </select></div>
+        <div><label for="dates">Preferred dates</label><input type="text" id="dates" name="dates"></div>
+      </div>
+      <div><label for="destination">Destination</label><input type="text" id="destination" name="destination"></div>
+      <div><label for="message">Tell me about the trip</label><textarea id="message" name="message" placeholder="Number of travelers, occasion, budget range"></textarea></div>
+      <button type="submit">Send inquiry</button>
+      <div id="form-status"></div>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="brand">Fruitty's <span style="color:var(--mango);">Travel</span> &amp; Adventures</div>
-    <p>Jamaica &middot; Custom itineraries &middot; Booked with care</p>
+    <div><div class="tag">Let's Travel Together, See You In Jamaica<svg class="flag" role="img" aria-label="Jamaican flag"><use href="#jm-flag"/></svg></div><div style="margin-top:6px;">&copy; Fruitty's Travel &amp; Adventures</div></div>
+    <div><a href="portal.html">Client Portal</a><a href="admin.html">Agent Login</a></div>
   </div>
 </footer>
+
 <script>
-(function(){
-  var CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTksC1DUM05LzKHG3k5EGGN2NRjKfFC9RKZ0aFql_7fotve8qsgl2F4mEFPgKWKXChWhRmWsp5BU8cd/pub?gid=472509309&single=true&output=csv";
-  function parse(t){var rows=[],row=[],f="",q=false;for(var i=0;i<t.length;i++){var c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++;}else q=false;}else f+=c;}else{if(c=='"')q=true;else if(c==','){row.push(f);f="";}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);rows.push(row);row=[];f="";}else f+=c;}}if(f!==""||row.length){row.push(f);rows.push(row);}return rows;}
-  fetch(CSV_URL).then(function(r){return r.text();}).then(function(t){
-    var rows=parse(t).slice(1).filter(function(r){return r[0]&&r[0].trim();});
-    if(!rows.length) return;
-    var box=document.getElementById("review-list"); if(!box) return; box.textContent="";
-    rows.forEach(function(r){
-      var b=document.createElement("blockquote"); b.className="review";
-      var p=document.createElement("p"); p.textContent=r[0].trim(); b.appendChild(p);
-      var f=document.createElement("footer"); f.textContent=[r[1],r[2]].filter(Boolean).join(" · ") || "Fruitty's traveler"; b.appendChild(f);
-      box.appendChild(b);
-    });
-  }).catch(function(){});
-})();
+  document.getElementById('menuToggle').addEventListener('click',function(){document.getElementById('nav').classList.toggle('open');});
+  document.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open');});});
+  var form=document.getElementById('inquiryForm'), statusEl=document.getElementById('form-status');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+    .then(function(r){
+      if(r.ok){statusEl.textContent="Thanks, I've got your details and will follow up soon.";form.reset();}
+      else{statusEl.textContent="Something went wrong. Please try again or WhatsApp me directly.";}
+    }).catch(function(){statusEl.textContent="Something went wrong. Please try again or WhatsApp me directly.";});
+  });
 </script>
 </body>
 </html>
