@@ -94,7 +94,11 @@
   /* VISA + MENTORSHIP */
   .services{background:var(--royal); color:#fff;}
   .services .wrap{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
-  .services h2{font-size:clamp(2.1rem,4vw,3.2rem); color:#fff; margin-bottom:12px;}
+  .services{padding:44px 0;}
+  .services .wrap{gap:36px;}
+  .services h2{font-size:clamp(1.5rem,2.6vw,2.1rem); color:#fff; margin-bottom:8px;}
+  .services .btn{padding:10px 22px; font-size:.9rem;}
+  .services p{font-size:.92rem;}
   .services p{color:#fff; max-width:46ch;}
   .services .kicker{color:var(--gold);}
 
@@ -369,13 +373,13 @@
       <div class="kicker">Visa services</div>
       <h2>Entry requirements, sorted.</h2>
       <p>Not sure what you need to enter your destination? Ask for help with your visa application and requirements before you book anything.</p>
-      <p style="margin-top:20px;"><a href="#plan" class="btn btn-gold">Ask about visas</a></p>
+      <p style="margin-top:14px;"><a href="#plan" class="btn btn-gold">Ask about visas</a></p>
     </div>
     <div>
       <div class="kicker">Mentorship</div>
       <h2>Want to sell travel too?</h2>
       <p>Interested in becoming a travel agent? Get in touch to hear about the mentorship program as it opens up.</p>
-      <p style="margin-top:20px;"><a href="#plan" class="btn btn-ghost">Register interest</a></p>
+      <p style="margin-top:14px;"><a href="#plan" class="btn btn-ghost">Register interest</a></p>
     </div>
   </div>
 </section>
@@ -458,7 +462,7 @@
   });
 
   /* HOTELS & PRICES: edit these in your Google Sheet. Paste your published CSV link between the quotes below. */
-  var SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1-fild1wkd6MkyNdhEW9KBsdVmO_b5M6JCTtRFmwFaV0/edit?gid=876817573#gid=876817573";
+  var SHEET_CSV_URL = "";
 
   function parseCSV(text){
     var rows=[], row=[], cur="", q=false, i, c;
