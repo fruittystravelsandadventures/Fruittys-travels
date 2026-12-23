@@ -39,8 +39,10 @@
   header{position:absolute; top:0; left:0; right:0; z-index:10;}
   .navbar{max-width:var(--max); margin:0 auto; padding:22px 28px; display:flex; justify-content:space-between; align-items:center;}
   .brand{font-family:'Outfit',sans-serif; font-weight:700; font-size:1.25rem; color:#fff; text-decoration:none;}
-  nav a{color:#fff; text-decoration:none; margin-left:26px; font-size:.95rem;}
-  nav a.pill{background:var(--gold); color:var(--ink); padding:9px 20px; border-radius:999px;}
+  .navbar{gap:20px;}
+  nav{display:flex; align-items:center;}
+  nav a{color:#fff; text-decoration:none; margin-left:20px; font-size:.9rem; white-space:nowrap;}
+  nav a.pill{background:var(--gold); color:var(--ink); padding:9px 20px; border-radius:999px; font-weight:700;}
   .menu-toggle{display:none; background:none; border:none; color:#fff; font-size:1.7rem; cursor:pointer;}
 
   /* HERO: drop a photo at images/hero.jpg and it appears automatically */
@@ -179,12 +181,14 @@
   footer .tag{font-family:'Outfit',sans-serif; color:var(--gold); font-size:1.3rem; font-weight:800;}
   footer a{text-decoration:none; margin-right:18px;}
 
-  @media (max-width:860px){
-    section{padding:60px 0;}
+  @media (max-width:1180px){
     nav{display:none;}
     .menu-toggle{display:block;}
-    nav.open{display:flex; flex-direction:column; position:absolute; top:70px; left:20px; right:20px; background:var(--olive-dark); padding:18px 22px; border-radius:6px;}
-    nav.open a{margin:10px 0;}
+    nav.open{display:flex; flex-direction:column; align-items:flex-start; position:absolute; top:70px; left:20px; right:20px; background:var(--olive-dark); padding:18px 22px; border-radius:6px; z-index:30;}
+    nav.open a{margin:10px 0; font-size:1rem;}
+  }
+  @media (max-width:860px){
+    section{padding:60px 0;}
     .strip .wrap{grid-template-columns:1fr 1fr;}
     .trip{grid-template-columns:1fr; gap:10px;}
     .steps{grid-template-columns:1fr 1fr;}
@@ -325,12 +329,12 @@
     </div>
     <!-- END GOOGLE REVIEWS WIDGET -->
     <div class="review-grid">
-      <figure class="review r1"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
-      <figure class="review r2"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
-      <figure class="review r3"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
-      <figure class="review r4"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
-      <figure class="review r5"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
-      <figure class="review r6"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
+      <figure class="review r1"><div class="shot"></div></figure>
+      <figure class="review r2"><div class="shot"></div></figure>
+      <figure class="review r3"><div class="shot"></div></figure>
+      <figure class="review r4"><div class="shot"></div></figure>
+      <figure class="review r5"><div class="shot"></div></figure>
+      <figure class="review r6"><div class="shot"></div></figure>
     </div>
   </div>
 </section>
