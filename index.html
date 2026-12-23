@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fruitty's Travel & Adventures | Jamaica Travel Agent</title>
-<meta name="description" content="Jamaica-based travel agent offering getaways, group trips, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
+<meta name="description" content="Jamaica-based travel agent offering getaways, group trips, family travel, special occasion trips, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -52,13 +52,13 @@
       linear-gradient(135deg, #0B8A3A 0%, #1546C8 100%);
   }
   .hero .eyebrow{font-size:.95rem; color:var(--gold-light); margin-bottom:18px;}
-  .hero h1{font-size:clamp(3.6rem,11vw,8rem); max-width:9ch; font-weight:900; line-height:.95;}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.6rem); max-width:14ch; font-weight:900; line-height:1;}
   .hero p{font-size:1.05rem; max-width:44ch; margin:22px 0 32px; color:#f0eee3;}
   .hero .actions{display:flex; gap:14px; flex-wrap:wrap;}
 
   /* WHAT WE DO STRIP */
   .strip{background:var(--olive); color:#fff; padding:28px 0;}
-  .strip .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:24px;}
+  .strip .wrap{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:24px;}
   .strip strong{display:block; font-family:'Outfit',sans-serif; font-size:1.45rem; color:var(--gold); font-weight:800;}
   .strip span{font-size:.9rem; color:#fff;}
 
@@ -153,6 +153,23 @@
   .portal-card .line{display:flex; justify-content:space-between; padding:8px 0; border-bottom:1px solid #eee; font-size:.95rem;}
   .portal-card .pay{display:block; text-align:center; margin-top:18px; background:var(--gold); padding:12px; border-radius:999px; font-weight:500;}
 
+
+  /* HOTELS & PRICES */
+  .hotel-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:38px;}
+  .hotel{background:#fff; border:1.5px solid rgba(11,138,58,.2); border-radius:6px; overflow:hidden; display:flex; flex-direction:column;}
+  .hotel .pic{aspect-ratio:16/10; background-size:cover; background-position:center; background-color:var(--olive);}
+  .hotel .body{padding:20px; display:flex; flex-direction:column; gap:6px; flex:1;}
+  .hotel h3{font-size:1.5rem; color:var(--olive); font-weight:800;}
+  .hotel .loc{color:var(--royal); font-weight:600; font-size:.9rem;}
+  .hotel .pkg{color:#38453c; font-size:.9rem;}
+  .hotel .price{font-family:'Outfit',sans-serif; font-size:2rem; font-weight:900; color:var(--ink); margin-top:6px; line-height:1;}
+  .hotel .note{color:#38453c; font-size:.85rem;}
+  .hotel .book{margin-top:auto; align-self:flex-start; background:var(--gold); color:var(--ink); padding:10px 22px; border-radius:999px; text-decoration:none; font-weight:700; font-size:.92rem;}
+  .hotel .thumbs{display:flex; gap:6px; padding:8px 20px 0; flex-wrap:wrap;}
+  .hotel .thumb{width:52px; height:38px; border:2px solid #fff; outline:1.5px solid rgba(11,138,58,.35); border-radius:3px; background-size:cover; background-position:center; cursor:pointer; padding:0;}
+  .hotel .thumb:hover{outline-color:var(--gold);}
+  .hotel-empty{margin-top:30px; color:#38453c;}
+
   footer{background:var(--ink); color:#cfcabb; padding:44px 0; font-size:.92rem;}
   footer .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:18px;}
   footer .tag{font-family:'Outfit',sans-serif; color:var(--gold); font-size:1.3rem; font-weight:800;}
@@ -169,6 +186,7 @@
     .steps{grid-template-columns:1fr 1fr;}
     .excuses-grid,.services .wrap,.about .wrap,.inquiry .wrap{grid-template-columns:1fr;}
     .row{grid-template-columns:1fr;}
+    .hotel-grid{grid-template-columns:1fr;}
     .review-grid{grid-template-columns:1fr 1fr;}
     .portal .wrap{grid-template-columns:1fr;}
     .photos{max-width:420px;}
@@ -191,6 +209,7 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
     <nav id="nav">
       <a href="#packages">Packages</a>
+      <a href="#hotels">Hotels</a>
       <a href="#how">How it works</a>
       <a href="#reviews">Reviews</a>
       <a href="#services">Visas</a>
@@ -205,7 +224,7 @@
   <div class="wrap">
     <div class="eyebrow"><svg class="flag" role="img" aria-label="Jamaican flag"><use href="#jm-flag"/></svg>Jamaica-based travel agent</div>
     <h1>Let's Travel Together</h1>
-    <p>Getaways, group trips, visa help and personal trip planning, handled by someone who knows Jamaica from the ground up. See you in Jamaica.</p>
+    <p>I assist groups, families and persons celebrating a special occasion with getaways, visa help and personal trip planning, handled by someone who knows Jamaica from the ground up. See you in Jamaica.</p>
     <div class="actions">
       <a href="#plan" class="btn btn-gold">Plan my trip</a>
       <a href="#packages" class="btn btn-ghost">See packages</a>
@@ -216,7 +235,8 @@
 <div class="strip">
   <div class="wrap">
     <div><strong>Getaways</strong><span>Jamaica &amp; short international escapes</span></div>
-    <div><strong>Group trips</strong><span>Schools, families, friends</span></div>
+    <div><strong>Groups &amp; families</strong><span>Schools, reunions, friends and family</span></div>
+    <div><strong>Special occasions</strong><span>Birthdays, anniversaries, celebrations</span></div>
     <div><strong>Visa help</strong><span>Guidance through your application</span></div>
     <div><strong>Solo-friendly</strong><span>Companionship for solo travelers</span></div>
   </div>
@@ -243,11 +263,21 @@
         <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
       <div class="trip">
-        <div><h3>Group &amp; school trips</h3><p>Full logistics for larger groups, including hotels, family-friendly options and coordination from first call to last flight.</p></div>
+        <div><h3>Groups, families &amp; special occasions</h3><p>Full logistics for school and church groups, family trips and celebrations like birthdays and anniversaries, including hotels, family-friendly options and coordination from first call to last flight.</p></div>
         <div class="meta">Worldwide</div>
         <a class="go" href="#plan">Start a group inquiry</a>
       </div>
     </div>
+  </div>
+</section>
+
+
+<section class="tint" id="hotels">
+  <div class="wrap">
+    <div class="kicker">Hotels &amp; prices</div>
+    <h2 class="section-title">Stay somewhere great.</h2>
+    <div class="hotel-grid" id="hotelGrid"></div>
+    <p class="hotel-empty" id="hotelEmpty" style="display:none;">Current hotel rates are available on request. <a href="#plan" style="color:var(--olive); font-weight:700;">Ask for a quote</a></p>
   </div>
 </section>
 
@@ -283,6 +313,13 @@
   <div class="wrap">
     <div class="kicker">Client reviews</div>
     <h2 class="section-title">Real clients. Real trips.</h2>
+    <!-- GOOGLE REVIEWS WIDGET: paste the code your widget service gives you on the line below this comment -->
+    <div style="margin-top:36px;">
+      <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+      <script src="https://elfsightcdn.com/platform.js" async></script>
+      <div class="elfsight-app-e448b8d5-0a13-45a2-bfef-f3412c01e058" data-elfsight-app-lazy></div>
+    </div>
+    <!-- END GOOGLE REVIEWS WIDGET -->
     <div class="review-grid">
       <figure class="review r1"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
       <figure class="review r2"><div class="shot"></div><figcaption><strong>Client name</strong>Trip name</figcaption></figure>
@@ -411,6 +448,79 @@
       else{statusEl.textContent="Something went wrong. Please try again or WhatsApp me directly.";}
     }).catch(function(){statusEl.textContent="Something went wrong. Please try again or WhatsApp me directly.";});
   });
+
+  /* HOTELS & PRICES: edit these in your Google Sheet. Paste your published CSV link between the quotes below. */
+  var SHEET_CSV_URL = "";
+
+  function parseCSV(text){
+    var rows=[], row=[], cur="", q=false, i, c;
+    for(i=0;i<text.length;i++){
+      c=text[i];
+      if(q){
+        if(c==='"' && text[i+1]==='"'){cur+='"'; i++;}
+        else if(c==='"'){q=false;}
+        else{cur+=c;}
+      } else {
+        if(c==='"'){q=true;}
+        else if(c===','){row.push(cur); cur="";}
+        else if(c==='\n'){row.push(cur); rows.push(row); row=[]; cur="";}
+        else if(c!=='\r'){cur+=c;}
+      }
+    }
+    if(cur.length||row.length){row.push(cur); rows.push(row);}
+    return rows;
+  }
+  function toImgUrl(u){
+    u=u.trim();
+    var m=u.match(/drive\.google\.com\/file\/d\/([\w-]+)/) || u.match(/drive\.google\.com\/(?:open|uc)\?[^ ]*id=([\w-]+)/);
+    if(m){ return 'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w1200'; }
+    if(/^https?:/i.test(u)){ return u; }
+    return 'images/'+u;
+  }
+  function renderHotels(list){
+    var grid=document.getElementById('hotelGrid'), empty=document.getElementById('hotelEmpty');
+    grid.innerHTML="";
+    if(!list.length){empty.style.display='block'; return;}
+    empty.style.display='none';
+    list.forEach(function(h){
+      var card=document.createElement('div'); card.className='hotel';
+      var pic=document.createElement('div'); pic.className='pic';
+      var photos=(h.photo||'').split(/[\s,;|]+/).filter(Boolean).map(toImgUrl);
+      function showPhoto(u){ pic.style.backgroundImage='url("'+u.replace(/"/g,'%22')+'")'; }
+      if(photos.length){ showPhoto(photos[0]); }
+      else { pic.style.backgroundImage="linear-gradient(135deg,#0B8A3A,#1546C8)"; }
+      var thumbs=null;
+      if(photos.length>1){
+        thumbs=document.createElement('div'); thumbs.className='thumbs';
+        photos.forEach(function(u){
+          var t=document.createElement('button'); t.type='button'; t.className='thumb';
+          t.style.backgroundImage='url("'+u.replace(/"/g,'%22')+'")';
+          t.addEventListener('click',function(){ showPhoto(u); });
+          thumbs.appendChild(t);
+        });
+      }
+      var body=document.createElement('div'); body.className='body';
+      function add(tag,cls,txt){ if(!txt) return; var e=document.createElement(tag); e.className=cls; e.textContent=txt; body.appendChild(e); }
+      add('h3','',h.hotel); add('div','loc',h.location); add('div','pkg',h.package);
+      add('div','price',h.price); add('div','note',h.notes);
+      var b=document.createElement('a'); b.className='book'; b.href='#plan'; b.textContent='Ask about this stay';
+      b.addEventListener('click',function(){ var m=document.getElementById('message'); if(m){ m.value='I am interested in: '+(h.hotel||'')+(h.package?' ('+h.package+')':''); } });
+      body.appendChild(b);
+      card.appendChild(pic); if(thumbs){ card.appendChild(thumbs); } card.appendChild(body); grid.appendChild(card);
+    });
+  }
+  function loadHotels(){
+    if(!SHEET_CSV_URL){ renderHotels([]); return; }
+    fetch(SHEET_CSV_URL).then(function(r){return r.text();}).then(function(t){
+      var rows=parseCSV(t), head=(rows.shift()||[]).map(function(x){return x.trim().toLowerCase();}), out=[];
+      rows.forEach(function(r){
+        var o={}; head.forEach(function(k,i){ o[k]=(r[i]||'').trim(); });
+        if(o.hotel && o.available.toLowerCase()!=='no'){ out.push(o); }
+      });
+      renderHotels(out);
+    }).catch(function(){ renderHotels([]); });
+  }
+  loadHotels();
 </script>
 </body>
 </html>
