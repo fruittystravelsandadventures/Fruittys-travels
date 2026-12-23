@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fruitty's Travel & Adventures | Jamaica Travel Agent</title>
-<meta name="description" content="Jamaica-based travel agent offering getaways, group trips, family travel, special occasion trips, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
+<meta name="description" content="Jamaica-based travel agent offering getaways, family trips, girls trips, boys trips, anniversaries, honeymoons, solo travel, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -43,12 +43,16 @@
   nav a.pill{background:var(--gold); color:var(--ink); padding:9px 20px; border-radius:999px;}
   .menu-toggle{display:none; background:none; border:none; color:#fff; font-size:1.7rem; cursor:pointer;}
 
-  /* HERO: images/hero.jpg.jpeg */
+  /* HERO: drop a photo at images/hero.jpg and it appears automatically */
   .hero{
     min-height:92vh; display:flex; align-items:flex-end; color:#fff; padding:150px 0 80px;
     background:
       linear-gradient(180deg, rgba(5,94,39,.15) 0%, rgba(5,94,39,.78) 100%),
       url('images/hero.jpg') center/cover no-repeat,
+      url('images/hero.jpeg') center/cover no-repeat,
+      url('images/hero.png') center/cover no-repeat,
+      url('images/hero.jpg.jpeg') center/cover no-repeat,
+      url('images/hero.png.jpeg') center/cover no-repeat,
       linear-gradient(135deg, #0B8A3A 0%, #1546C8 100%);
   }
   .hero .eyebrow{font-size:.95rem; color:var(--gold-light); margin-bottom:18px;}
@@ -96,9 +100,9 @@
   .about .wrap{display:grid; grid-template-columns:.8fr 1.2fr; gap:56px; align-items:center;}
   .photos{display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto auto; gap:12px;}
   .photo{border-radius:4px; background-size:cover; background-position:center;}
-  .photo.main{grid-column:1 / 3; aspect-ratio:4/5; background-image:url(''),linear-gradient(160deg,var(--gold-light),var(--olive));}
-  .photo.p2{aspect-ratio:1/1; background-image:url('images/negayle2.jpg'),linear-gradient(160deg,var(--royal),var(--olive));}
-  .photo.p3{aspect-ratio:1/1; background-image:url('images/negayle3.jpg'),linear-gradient(160deg,var(--olive),var(--gold));}
+  .photo.main{grid-column:1 / 3; aspect-ratio:4/5; background-image:url('images/negayle.jpg'),url('images/negayle.jpeg'),url('images/negayle.png'),url('images/negayle.jpg.jpeg'),url('images/negayle.png.jpeg'),linear-gradient(160deg,var(--gold-light),var(--olive));}
+  .photo.p2{aspect-ratio:1/1; background-image:url('images/negayle2.jpg'),url('images/negayle2.jpeg'),url('images/negayle2.png'),url('images/negayle2.jpg.jpeg'),url('images/negayle2.png.jpeg'),linear-gradient(160deg,var(--royal),var(--olive));}
+  .photo.p3{aspect-ratio:1/1; background-image:url('images/negayle3.jpg'),url('images/negayle3.jpeg'),url('images/negayle3.png'),url('images/negayle3.jpg.jpeg'),url('images/negayle3.png.jpeg'),linear-gradient(160deg,var(--olive),var(--gold));}
   .about{background:#F0F8F2;}
   .about p{max-width:54ch; color:#38453c; font-size:1rem;}
 
@@ -132,12 +136,12 @@
   .review .shot{aspect-ratio:3/4; border-radius:4px; background-size:cover; background-position:center;}
   .review figcaption{font-size:.9rem; color:#38453c; margin-top:10px;}
   .review figcaption strong{display:block; color:var(--olive); font-family:'Outfit',sans-serif; font-size:1.05rem;}
-  .r1 .shot{background-image:url('images/review1.jpg'),linear-gradient(160deg,var(--gold-light),var(--olive));}
-  .r2 .shot{background-image:url('images/review2.jpg'),linear-gradient(160deg,var(--royal),var(--olive));}
-  .r3 .shot{background-image:url('images/review3.jpg'),linear-gradient(160deg,var(--olive),var(--gold));}
-  .r4 .shot{background-image:url('images/review4.jpg'),linear-gradient(160deg,var(--olive),var(--royal));}
-  .r5 .shot{background-image:url('images/review5.jpg'),linear-gradient(160deg,var(--gold),var(--royal));}
-  .r6 .shot{background-image:url('images/review6.jpg'),linear-gradient(160deg,var(--gold-light),var(--royal));}
+  .r1 .shot{background-image:url('images/review1.jpg'),url('images/review1.jpeg'),url('images/review1.png'),url('images/review1.jpg.jpeg'),url('images/review1.png.jpeg'),linear-gradient(160deg,var(--gold-light),var(--olive));}
+  .r2 .shot{background-image:url('images/review2.jpg'),url('images/review2.jpeg'),url('images/review2.png'),url('images/review2.jpg.jpeg'),url('images/review2.png.jpeg'),linear-gradient(160deg,var(--royal),var(--olive));}
+  .r3 .shot{background-image:url('images/review3.jpg'),url('images/review3.jpeg'),url('images/review3.png'),url('images/review3.jpg.jpeg'),url('images/review3.png.jpeg'),linear-gradient(160deg,var(--olive),var(--gold));}
+  .r4 .shot{background-image:url('images/review4.jpg'),url('images/review4.jpeg'),url('images/review4.png'),url('images/review4.jpg.jpeg'),url('images/review4.png.jpeg'),linear-gradient(160deg,var(--olive),var(--royal));}
+  .r5 .shot{background-image:url('images/review5.jpg'),url('images/review5.jpeg'),url('images/review5.png'),url('images/review5.jpg.jpeg'),url('images/review5.png.jpeg'),linear-gradient(160deg,var(--gold),var(--royal));}
+  .r6 .shot{background-image:url('images/review6.jpg'),url('images/review6.jpeg'),url('images/review6.png'),url('images/review6.jpg.jpeg'),url('images/review6.png.jpeg'),linear-gradient(160deg,var(--gold-light),var(--royal));}
 
   /* PORTAL */
   .portal{background:var(--olive-dark); color:#fff;}
@@ -224,7 +228,7 @@
   <div class="wrap">
     <div class="eyebrow"><svg class="flag" role="img" aria-label="Jamaican flag"><use href="#jm-flag"/></svg>Jamaica-based travel agent</div>
     <h1>Let's Travel Together</h1>
-    <p>I assist groups, families and persons celebrating a special occasion with getaways, visa help and personal trip planning, handled by someone who knows Jamaica from the ground up. See you in Jamaica.</p>
+    <p>I assist with families, groups, girls trips, boys trips, anniversaries, honeymoons and solo travelers, from getaways to visa help and personal trip planning, handled by someone who knows Jamaica from the ground up. See you in Jamaica.</p>
     <div class="actions">
       <a href="#plan" class="btn btn-gold">Plan my trip</a>
       <a href="#packages" class="btn btn-ghost">See packages</a>
@@ -235,10 +239,10 @@
 <div class="strip">
   <div class="wrap">
     <div><strong>Getaways</strong><span>Jamaica &amp; short international escapes</span></div>
-    <div><strong>Groups &amp; families</strong><span>Schools, reunions, friends and family</span></div>
-    <div><strong>Special occasions</strong><span>Birthdays, anniversaries, celebrations</span></div>
+    <div><strong>Families &amp; groups</strong><span>Family trips, girls trips, boys trips</span></div>
+    <div><strong>Couples</strong><span>Anniversaries and honeymoons</span></div>
     <div><strong>Visa help</strong><span>Guidance through your application</span></div>
-    <div><strong>Solo-friendly</strong><span>Companionship for solo travelers</span></div>
+    <div><strong>Solo travelers</strong><span>Plans and support for travelling on your own</span></div>
   </div>
 </div>
 
@@ -263,7 +267,7 @@
         <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
       <div class="trip">
-        <div><h3>Groups, families &amp; special occasions</h3><p>Full logistics for school and church groups, family trips and celebrations like birthdays and anniversaries, including hotels, family-friendly options and coordination from first call to last flight.</p></div>
+        <div><h3>Families, groups &amp; celebrations</h3><p>Family trips, girls trips, boys trips, anniversaries, honeymoons and solo travel, with hotels, itineraries and coordination from first call to last flight.</p></div>
         <div class="meta">Worldwide</div>
         <a class="go" href="#plan">Start a group inquiry</a>
       </div>
