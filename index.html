@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fruitty's Travel & Adventures | Jamaica Travel Agent</title>
-<meta name="description" content="Jamaica-based travel agent offering getaways, family trips, girls trips, boys trips, anniversaries, honeymoons, solo travel, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
+<meta name="description" content="Jamaica-based travel agent handling trips throughout Jamaica and beyond, including getaways, family trips, girls trips, boys trips, anniversaries, honeymoons, solo travel, visa help and personal trip planning. Let's Travel Together, See You In Jamaica.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800;900&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -67,6 +67,13 @@
   .strip .wrap{display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:24px;}
   .strip strong{display:block; font-family:'Outfit',sans-serif; font-size:1.45rem; color:var(--gold); font-weight:800;}
   .strip span{font-size:.9rem; color:#fff;}
+
+  /* SERVICES */
+  .svc-intro{max-width:60ch; color:#38453c; margin-top:14px;}
+  .svc-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:22px; margin-top:34px;}
+  .svc{border-top:4px solid var(--gold); padding-top:14px;}
+  .svc h3{font-size:1.35rem; color:var(--olive); font-weight:800; margin-bottom:6px;}
+  .svc p{margin:0; color:#38453c; font-size:.92rem;}
 
   /* PACKAGES */
   .trip-list{margin-top:44px; border-top:1px solid rgba(11,138,58,.25);}
@@ -198,6 +205,7 @@
     .steps{grid-template-columns:1fr 1fr;}
     .excuses-grid,.services .wrap,.about .wrap,.inquiry .wrap{grid-template-columns:1fr;}
     .row{grid-template-columns:1fr;}
+    .svc-grid{grid-template-columns:1fr 1fr;}
     .hotel-grid{grid-template-columns:1fr;}
     .review-grid{grid-template-columns:1fr 1fr;}
     .portal .wrap{grid-template-columns:1fr;}
@@ -254,6 +262,21 @@
   </div>
 </div>
 
+
+<section id="services-list">
+  <div class="wrap">
+    <div class="kicker">What I handle</div>
+    <h2 class="section-title">Everything for your trip, in one place.</h2>
+    <p class="svc-intro">I handle travel throughout Jamaica, not only trips leaving from Montego Bay, for local and international clients, individuals and groups.</p>
+    <div class="svc-grid">
+      <div class="svc"><h3>Hotel bookings</h3><p>I find and book the right hotel or resort for your budget, group size and dates, anywhere in Jamaica.</p></div>
+      <div class="svc"><h3>Excursions</h3><p>Tours and activities arranged ahead of time, from waterfalls and horseback rides to boat trips and local food experiences.</p></div>
+      <div class="svc"><h3>Transfers</h3><p>Airport pickups, drop-offs and rides between hotels and attractions, so you are never left figuring out how to get around.</p></div>
+      <div class="svc"><h3>Itinerary planning</h3><p>A day-by-day plan built around what you want to do, so every day of your trip is organized before you arrive.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="packages">
   <div class="wrap">
     <div class="kicker">Packages</div>
@@ -265,8 +288,8 @@
         <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
       <div class="trip">
-        <div><h3>The 48-Hour Getaway</h3><p>A short international escape planned tightly around MBJ. Leave Friday and be home before the work week.</p></div>
-        <div class="meta">Departing Montego Bay (MBJ)</div>
+        <div><h3>The 48-Hour Getaway</h3><p>A short international escape from Jamaica, planned tightly so you can leave Friday and be home before the work week.</p></div>
+        <div class="meta">Flying out of Jamaica</div>
         <a class="go" href="#plan">Ask for dates &amp; pricing</a>
       </div>
       <div class="trip">
@@ -394,7 +417,7 @@
     <div>
       <div class="kicker">Meet your agent</div>
       <h2 class="section-title">Rooted in Jamaica, growing with every trip.</h2>
-      <p style="margin-top:20px;">I started Fruitty's Travel &amp; Adventures because I was told I could make good money in this industry, and I believed it would let me travel a lot, something I had just started to get interested in. What began as an opportunity has grown into a real love for travel. My understanding of the industry keeps growing, and so does the care I put into every trip.</p>
+      <p style="margin-top:20px;">Hi, I'm Negayle Reid, founder of Fruitty's Travel &amp; Adventures. I started the business because I was told I could make good money in this industry, and I believed it would let me travel a lot, something I had just started to get interested in. What began as an opportunity has grown into a real love for travel. My understanding of the industry keeps growing, and so does the care I put into every trip.</p>
       <p>I plan each trip personally and give honest advice on what is actually worth your time and money, in Jamaica and beyond.</p>
     </div>
   </div>
